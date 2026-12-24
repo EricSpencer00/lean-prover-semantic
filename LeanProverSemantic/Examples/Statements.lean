@@ -84,6 +84,10 @@ diamond  PASS  4/4 mutants refuted -/
 #guard_msgs in
 #validate sum_le_sorry
 
+/-- error: Unknown identifier `IsEven` -/
+#guard_msgs in -- Not bronze: Lean recovers from the unknown name with `sorry`.
+#validate ∀ x : Nat, IsEven x
+
 /-- info: agree    PASS -/
 #guard_msgs in
 #compare ∀ x : Int, 0 < x → x * x = 9 → x = 3 with ∀ x : Nat, x > 0 → x ^ 2 = 9 → x = 3

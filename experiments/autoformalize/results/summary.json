@@ -1,0 +1,182 @@
+{
+  "bars": {
+    "compiling_not_enough": false,
+    "gold": false,
+    "diamond": false,
+    "verdict": "FAIL"
+  },
+  "pooled": {
+    "samples": 1024,
+    "refused_before_lean": 418,
+    "compiled": {
+      "k": 503,
+      "n": 1024,
+      "rate": 0.4912
+    },
+    "gradeable_of_compiled": {
+      "k": 492,
+      "n": 503,
+      "rate": 0.9781
+    },
+    "compiled_but_unfaithful": {
+      "k": 23,
+      "n": 492,
+      "rate": 0.0467
+    },
+    "compiled_but_fail_gold": {
+      "k": 2,
+      "n": 492,
+      "rate": 0.0041
+    },
+    "gold_but_fail_diamond": {
+      "k": 1,
+      "n": 489,
+      "rate": 0.002
+    },
+    "distinct": {
+      "gradeable": 309,
+      "unfaithful": 20,
+      "gold_precision": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "gold_recall": {
+        "k": 2,
+        "n": 20,
+        "rate": 0.1
+      },
+      "unfaithful_given_diamond_fail": {
+        "k": 0,
+        "n": 1,
+        "rate": 0.0
+      },
+      "unfaithful_given_diamond_pass": {
+        "k": 18,
+        "n": 305,
+        "rate": 0.059
+      },
+      "gold_pass_diamond_skip": 1,
+      "diamond_gap": -0.05901639344262295,
+      "diamond_gap_ci95": [
+        -0.10204081632653061,
+        -0.023972602739726026
+      ]
+    }
+  },
+  "meta-llama/Llama-3.1-8B-Instruct": {
+    "samples": 512,
+    "refused_before_lean": 418,
+    "compiled": {
+      "k": 18,
+      "n": 512,
+      "rate": 0.0352
+    },
+    "gradeable_of_compiled": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0
+    },
+    "compiled_but_unfaithful": {
+      "k": 4,
+      "n": 18,
+      "rate": 0.2222
+    },
+    "compiled_but_fail_gold": {
+      "k": 2,
+      "n": 18,
+      "rate": 0.1111
+    },
+    "gold_but_fail_diamond": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0
+    },
+    "distinct": {
+      "gradeable": 18,
+      "unfaithful": 4,
+      "gold_precision": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "gold_recall": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "unfaithful_given_diamond_fail": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "unfaithful_given_diamond_pass": {
+        "k": 2,
+        "n": 16,
+        "rate": 0.125
+      },
+      "gold_pass_diamond_skip": 0,
+      "diamond_gap": null,
+      "diamond_gap_ci95": null
+    }
+  },
+  "openai/gpt-oss-20b": {
+    "samples": 512,
+    "refused_before_lean": 0,
+    "compiled": {
+      "k": 485,
+      "n": 512,
+      "rate": 0.9473
+    },
+    "gradeable_of_compiled": {
+      "k": 474,
+      "n": 485,
+      "rate": 0.9773
+    },
+    "compiled_but_unfaithful": {
+      "k": 19,
+      "n": 474,
+      "rate": 0.0401
+    },
+    "compiled_but_fail_gold": {
+      "k": 0,
+      "n": 474,
+      "rate": 0.0
+    },
+    "gold_but_fail_diamond": {
+      "k": 1,
+      "n": 473,
+      "rate": 0.0021
+    },
+    "distinct": {
+      "gradeable": 291,
+      "unfaithful": 16,
+      "gold_precision": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "gold_recall": {
+        "k": 0,
+        "n": 16,
+        "rate": 0.0
+      },
+      "unfaithful_given_diamond_fail": {
+        "k": 0,
+        "n": 1,
+        "rate": 0.0
+      },
+      "unfaithful_given_diamond_pass": {
+        "k": 16,
+        "n": 289,
+        "rate": 0.0554
+      },
+      "gold_pass_diamond_skip": 1,
+      "diamond_gap": -0.05536332179930796,
+      "diamond_gap_ci95": [
+        -0.09655172413793103,
+        -0.02120141342756184
+      ]
+    }
+  }
+}

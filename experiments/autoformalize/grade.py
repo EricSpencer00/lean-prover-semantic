@@ -59,7 +59,9 @@ def diamond_gap(rows):
 
 
 def summarize(samples, graded):
-    s = {"samples": len(samples), "compiled": rate(samples, lambda x: graded[x["id"], x["statement"]]["compiled"])}
+    s = {"samples": len(samples),
+         "refused_before_lean": sum(graded[x["id"], x["statement"]]["output"] == "rejected before Lean" for x in samples),
+         "compiled": rate(samples, lambda x: graded[x["id"], x["statement"]]["compiled"])}
     rows = [graded[x["id"], x["statement"]] for x in samples]
     usable = [r for r in rows if r["gold"] is not None and r["faithful"] is not None]
     s["gradeable_of_compiled"] = rate([r for r in rows if r["compiled"]],
@@ -105,14 +107,17 @@ def bars(s):
 if __name__ == "__main__":
     out = Path(sys.argv[1])
     samples = [json.loads(line) for f in sys.argv[2:] for line in open(f)]
+    check = grade(("p00", REFS["p00"]["ref"]))
+    if not (check["diamond"] and check["faithful"]):
+        sys.exit(f"grader is broken, run `lake build`:\n{check['output']}")
     keys = sorted({(s["id"], s["statement"]) for s in samples}, key=str)
     with ThreadPoolExecutor(16) as ex:
         graded = dict(zip(keys, ex.map(grade, keys)))
     count = Counter((s["id"], s["statement"], s["model"]) for s in samples)
     with open(out / "graded.jsonl", "w") as f:
-        for k in keys:
+        for k in (k for k in keys if graded[k]["compiled"]):
             n = {m: c for (i, t, m), c in count.items() if (i, t) == k}
-            f.write(json.dumps(graded[k] | {"count": n}, ensure_ascii=False) + "\n")
+            f.write(json.dumps({x: v for x, v in graded[k].items() if x != "output"} | {"count": n}, ensure_ascii=False) + "\n")
     pooled = summarize(samples, graded)
     result = {"bars": bars(pooled), "pooled": pooled} | {
         m: summarize([s for s in samples if s["model"] == m], graded) for m in sorted({s["model"] for s in samples})}

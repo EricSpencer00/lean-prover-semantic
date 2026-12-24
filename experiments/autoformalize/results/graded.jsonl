@@ -1,0 +1,319 @@
+{"id": "p00", "statement": "forall (n : Nat) (m : Nat), n ≤ 3 → m ≤ 2 → (n + m) ≤ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p00", "statement": "∀ (n m : Nat), n ≤ 3 → m ≤ 2 → n + m ≤ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p00", "statement": "∀ (n m : Nat), n ≤ 3 ∧ m ≤ 2 → n + m ≤ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p00", "statement": "∀ n m : Nat, n ≤ 3 → m ≤ 2 → n + m ≤ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p01", "statement": "∀ (x : Int), x * x = 4 → x = 2 ∨ x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p01", "statement": "∀ x : Int, x * x = (4 : Int) → (x = 2 ∨ x = -2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p01", "statement": "∀ x : Int, x * x = 4 → (x = 2 ∨ x = -2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p01", "statement": "∀ x : Int, x * x = 4 → x = 2 ∨ x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p01", "statement": "∀ x : Int, x ^ 2 = 4 → x = 2 ∨ x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p02", "statement": "∀ (x : Int), x * x = 9 → x = 3 ∨ x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p02", "statement": "∀ (x : Int), x ^ 2 = 9 → (x = 3 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p02", "statement": "∀ x : Int, x * x = (9 : Int) → (x = (3 : Int) ∨ x = (-3 : Int))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p02", "statement": "∀ x : Int, x * x = 9 → (x = 3 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p02", "statement": "∀ x : Int, x * x = 9 → x = 3 ∨ x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p02", "statement": "∀ x : Int, x ^ 2 = 9 → (x = 3 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p03", "statement": "∀ x : Int, (0 < x ∧ x * x = 9) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p03", "statement": "∀ x : Nat, (0 < x ∧ x * x = 9) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p03", "statement": "∀ x : Nat, (x > 0 ∧ x * x = 9) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p03", "statement": "∀ x : Nat, 0 < x → x * x = 9 → x = 3", "compiled": true, "gold": true, "diamond": false, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p03", "statement": "∀ x : Nat, 0 < x ∧ x * x = 9 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p04", "statement": "∀ (x : Int), (x < 0 ∧ x * x = (16 : Int)) → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p04", "statement": "∀ (x : Int), (x < 0 ∧ x * x = 16) → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p04", "statement": "∀ (x : Int), x < 0 ∧ x * x = 16 → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p04", "statement": "∀ x : Int, (x < 0 ∧ x * x = 16) → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p04", "statement": "∀ x : Int, (x < 0 ∧ x ^ 2 = 16) → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p04", "statement": "∀ x : Int, x < 0 ∧ x * x = 16 → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p05", "statement": "∀ (x : Int), x * x < 5 → x ≥ (-2) ∧ x ≤ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p05", "statement": "∀ x : Int, (x * x < (5 : Int)) → ((-2 : Int) ≤ x ∧ x ≤ (2 : Int))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p05", "statement": "∀ x : Int, (x * x < 5) → (-2 ≤ x ∧ x ≤ 2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p05", "statement": "∀ x : Int, x * x < (5 : Int) → (-2 ≤ x ∧ x ≤ 2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p05", "statement": "∀ x : Int, x * x < 5 → ((-2 : Int) ≤ x ∧ x ≤ 2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p05", "statement": "∀ x : Int, x * x < 5 → (-2 ≤ x ∧ x ≤ 2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p05", "statement": "∀ x : Int, x * x < 5 → -2 ≤ x ∧ x ≤ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p06", "statement": "∀ (x : Int), x * x ≤ 9 → (-3 ≤ x ∧ x ≤ 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p06", "statement": "∀ x : Int, (x * x ≤ 9) → (-3 ≤ x ∧ x ≤ 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p06", "statement": "∀ x : Int, x * x ≤ 9 → (-3 ≤ x ∧ x ≤ 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p06", "statement": "∀ x : Int, x * x ≤ 9 → (x ≤ 3 ∧ -3 ≤ x)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p06", "statement": "∀ x : Int, x * x ≤ 9 → -3 ≤ x ∧ x ≤ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p07", "statement": "∀ (a b : Int), (a - b = 2 ∧ a + b = 4) → (a = 3 ∧ b = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p07", "statement": "∀ (a b : Int), a - b = 2 → a + b = 4 → a = 3 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p07", "statement": "∀ (a b : Int), a - b = 2 ∧ a + b = 4 → a = 3 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p07", "statement": "∀ a b : Int, a - b = 2 → a + b = 4 → a = 3 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p07", "statement": "∀ a b : Int, a - b = 2 ∧ a + b = 4 → a = 3 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p08", "statement": "∀ (a b : Int), a - b = (-3) ∧ a + b = 1 → a = -1 ∧ b = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p08", "statement": "∀ (a b : Int), a - b = -3 ∧ a + b = 1 → a = -1 ∧ b = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p08", "statement": "∀ a b : Int, (a - b = -3 ∧ a + b = 1) → (a = -1 ∧ b = 2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p08", "statement": "∀ a b : Int, a - b = (-3) ∧ a + b = 1 → a = (-1) ∧ b = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p08", "statement": "∀ a b : Int, a - b = -3 → a + b = 1 → a = -1 ∧ b = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p08", "statement": "∀ a b : Int, a - b = -3 ∧ a + b = 1 → a = -1 ∧ b = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p09", "statement": "∀ (a b : Int), a + b = 0 → a - b = 4 → a = 2 ∧ b = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p09", "statement": "∀ a b : Int, (a + b = 0 ∧ a - b = 4) → (a = 2 ∧ b = -2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p09", "statement": "∀ a b : Int, (a + b = 0 ∧ a - b = 4) → a = 2 ∧ b = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p09", "statement": "∀ a b : Int, (a + b = 0) ∧ (a - b = 4) → (a = 2) ∧ (b = -2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p09", "statement": "∀ a b : Int, a + b = 0 → a - b = 4 → a = 2 ∧ b = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p09", "statement": "∀ a b : Int, a + b = 0 ∧ a - b = 4 → a = 2 ∧ b = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p10", "statement": "∀ (n : Int), (n * n) % 4 = 0 ∨ (n * n) % 4 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p10", "statement": "∀ n : Int, ((n * n) % 4 = 0) ∨ ((n * n) % 4 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p10", "statement": "∀ n : Int, n * n % 4 = 0 ∨ n * n % 4 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p10", "statement": "∀ n : Int, n ^ 2 % 4 = 0 ∨ n ^ 2 % 4 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p10", "statement": "∀ n : Nat, n ^ 2 % 4 = 0 ∨ n ^ 2 % 4 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p11", "statement": "∀ (n : Int), ((n * n) % 3 = 0 ∨ (n * n) % 3 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p11", "statement": "∀ n : Int, ((n * n % 3) = 0) ∨ ((n * n % 3) = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p11", "statement": "∀ n : Int, (n * n) % 3 = 0 ∨ (n * n) % 3 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p11", "statement": "∀ n : Int, n ^ 2 % 3 = 0 ∨ n ^ 2 % 3 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p12", "statement": "∀ n : Int, (n % 2 = 1) → (n * n % 8 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p12", "statement": "∀ n : Int, n % 2 = 1 → (n * n) % 8 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p12", "statement": "∀ n : Nat, (n % 2 = 1) → n * n % 8 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p12", "statement": "∀ n : Nat, n % 2 = 1 → n ^ 2 % 8 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p13", "statement": "forall (n : Nat), ¬(n % 3 = 0) -> (n ^ 2) % 3 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p13", "statement": "∀ n : Int, (¬ (n % 3 = 0)) → ((n ^ 2) % 3 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p13", "statement": "∀ n : Int, (¬∃ k : Int, n = 3 * k) → ∃ m : Int, n * n = 3 * m + 1", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p13", "statement": "∀ n : Int, n % 3 ≠ 0 → n * n % 3 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p13", "statement": "∀ n : Int, ¬ (n % 3 = 0) → n * n % 3 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p13", "statement": "∀ n : Nat, n % 3 ≠ 0 → n ^ 2 % 3 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p14", "statement": "∀ (n : Int), (n % 2 = 0) ↔ ((n * n) % 2 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p14", "statement": "∀ n : Int, (2 ∣ n) ↔ (2 ∣ n * n)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p14", "statement": "∀ n : Int, (n % 2 = 0) ↔ ((n * n) % 2 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p14", "statement": "∀ n : Nat, (n % 2 = 0) ↔ ((n * n) % 2 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p15", "statement": "∀ (n : Int), ((3 : Int) ∣ n) ↔ ((3 : Int) ∣ n * n)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p15", "statement": "∀ (n : Int), (∃ k : Int, n = 3 * k) ↔ (∃ k : Int, n * n = 3 * k)", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p15", "statement": "∀ n : Int, (3 ∣ n) ↔ (3 ∣ n ^ 2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p15", "statement": "∀ n : Int, (n % 3 = 0) ↔ ((n * n) % 3 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p15", "statement": "∀ n : Int, (∃ k : Int, n = 3 * k) ↔ (∃ k : Int, n ^ 2 = 3 * k)", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p15", "statement": "∀ n : Int, 3 ∣ n ↔ 3 ∣ n ^ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p15", "statement": "∀ n : Int, n % 3 = 0 ↔ n * n % 3 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p16", "statement": "∀ (n : Int), 2 ∣ n → 3 ∣ n → 6 ∣ n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p16", "statement": "∀ (n : Int), 2 ∣ n ∧ 3 ∣ n → 6 ∣ n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p16", "statement": "∀ (n : Int), n % 2 = 0 ∧ n % 3 = 0 → n % 6 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p16", "statement": "∀ n : Int, (2 ∣ n ∧ 3 ∣ n) → 6 ∣ n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p16", "statement": "∀ n : Int, (∃ a : Int, n = 2 * a) ∧ (∃ b : Int, n = 3 * b) → ∃ c : Int, n = 6 * c", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p16", "statement": "∀ n : Int, 2 ∣ n → 3 ∣ n → 6 ∣ n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p16", "statement": "∀ n : Nat, (2 ∣ n ∧ 3 ∣ n) → 6 ∣ n", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p17", "statement": "forall (n : Nat), Nat.mul n (n+1) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p17", "statement": "∀ n : Int, ((n * (n + 1)) % 2 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p17", "statement": "∀ n : Int, (n * (n + 1)) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p17", "statement": "∀ n : Int, ∃ k : Int, n * (n + 1) = 2 * k", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p17", "statement": "∀ n : Nat, (n * (n + 1)) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p18", "statement": "∀ n : Int, (n ^ 3 - n) % 6 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p18", "statement": "∀ n : Int, 6 ∣ (n ^ 3 - n)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p18", "statement": "∀ n : Int, 6 ∣ n ^ 3 - n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p19", "statement": "∀ n : Nat, ((n ^ 3 - n) % 6 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p19", "statement": "∀ n : Nat, ((n ^ 3 - n) % 6) = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p19", "statement": "∀ n : Nat, (n ^ 3 - n) % 6 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 5}}
+{"id": "p19", "statement": "∀ n : Nat, Nat.mod (n ^ 3 - n) 6 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p20", "statement": "forall (x : Nat), x^2 - 5 * x + 6 = 0 → (x = 2 ∨ x = 3)", "compiled": true, "gold": false, "diamond": null, "faithful": false, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p20", "statement": "∀ (x : Int), ((x * x - 5 * x + 6) = 0) → (x = 2 ∨ x = 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p20", "statement": "∀ (x : Int), x^2 - 5 * x + 6 = 0 → x = 2 ∨ x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p20", "statement": "∀ x : Int, (x ^ 2 - 5 * x + 6 = 0) → (x = 2 ∨ x = 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p20", "statement": "∀ x : Int, x ^ 2 - 5 * x + 6 = 0 → (x = 2 ∨ x = 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p20", "statement": "∀ x : Int, x ^ 2 - 5 * x + 6 = 0 → x = 2 ∨ x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p21", "statement": "forall (x : Int), x^2 + x - 6 = 0 → x = 2 ∨ x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p21", "statement": "∀ (x : Int), (x ^ 2 + x - 6 = 0) → (x = 2 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p21", "statement": "∀ (x : Int), x * x + x - 6 = 0 → (x = 2 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p21", "statement": "∀ (x : Int), x ^ 2 + x - 6 = 0 → (x = 2 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p21", "statement": "∀ x : Int, (x ^ 2 + x - 6 = 0) → (x = 2 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p21", "statement": "∀ x : Int, x * x + x - 6 = 0 → (x = 2 ∨ x = -3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p21", "statement": "∀ x : Int, x * x + x - 6 = 0 → x = 2 ∨ x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p22", "statement": "forall (x : Int), x^2 - x - 2 = 0 → x = 2 ∨ x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p22", "statement": "∀ (x : Int), (x ^ 2 - x - 2 = 0) → (x = 2 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p22", "statement": "∀ (x : Int), x * x - x - 2 = 0 → (x = 2 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p22", "statement": "∀ (x : Int), x ^ 2 - x - 2 = 0 → x = 2 ∨ x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p22", "statement": "∀ x : Int, (x * x - x - 2 = 0) → (x = 2 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p22", "statement": "∀ x : Int, (x ^ 2 - x - 2 = 0) → (x = 2 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p22", "statement": "∀ x : Int, (x ^ 2 - x - 2 = 0) → x = 2 ∨ x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p23", "statement": "forall (x : Nat), Nat.pow x 2 + x = 12 -> x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p23", "statement": "∀ (x : Nat), x ^ 2 + x = 12 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p23", "statement": "∀ x : Nat, (x ^ 2 + x = 12) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p23", "statement": "∀ x : Nat, x * x + x = 12 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p23", "statement": "∀ x : Nat, x ^ 2 + x = 12 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p24", "statement": "forall (x : Int), x^2 + x = 12 -> x = 3 ∨ x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p24", "statement": "∀ (x : Int), (x * x + x) = 12 → x = 3 ∨ x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p24", "statement": "∀ (x : Int), x * x + x = 12 → x = 3 ∨ x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p24", "statement": "∀ (x : Int), x ^ 2 + x = 12 → (x = 3 ∨ x = -4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p24", "statement": "∀ x : Int, (x ^ 2 + x = 12) → (x = 3 ∨ x = -4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p24", "statement": "∀ x : Int, x ^ 2 + x = 12 → x = 3 ∨ x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p25", "statement": "forall (x : Int), (x ^ 2 = 1) = (x = 1) ∨ (x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p25", "statement": "∀ (x : Int), x ^ 2 = (1 : Int) ↔ (x = 1 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p25", "statement": "∀ (x : Int), x ^ 2 = 1 ↔ (x = 1 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p25", "statement": "∀ x : Int, x * x = 1 ↔ (x = 1 ∨ x = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p25", "statement": "∀ x : Int, x ^ 2 = 1 ↔ x = 1 ∨ x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p26", "statement": "∀ (x : Int), x * x = x ↔ x = 0 ∨ x = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p26", "statement": "∀ (x : Int), x ^ 2 = x ↔ x = 0 ∨ x = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p26", "statement": "∀ x : Int, x * x = x ↔ x = 0 ∨ x = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p26", "statement": "∀ x : Int, x ^ 2 = x ↔ (x = 0 ∨ x = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p26", "statement": "∀ x : Int, x ^ 2 = x ↔ x = 0 ∨ x = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p27", "statement": "forall (x : Int), x^3 = 4 * x -> x = 0 ∨ x = 2 ∨ x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p27", "statement": "∀ (x : Int), x ^ 3 = 4 * x → (x = 0 ∨ x = 2 ∨ x = -2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p27", "statement": "∀ (x : Int), x ^ 3 = 4 * x → x = 0 ∨ x = 2 ∨ x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p27", "statement": "∀ x : Int, x ^ 3 = 4 * x → (x = 0 ∨ x = 2 ∨ x = -2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p27", "statement": "∀ x : Int, x ^ 3 = 4 * x → x = 0 ∨ x = 2 ∨ x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p28", "statement": "forall (x : Int), x^3 = -8 -> x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p28", "statement": "∀ (x : Int), x ^ 3 = -8 → x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p28", "statement": "∀ x : Int, x ^ 3 = -8 → x = -2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p29", "statement": "forall (x : Int), 2 * x + 7 = 1 -> x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p29", "statement": "∀ (x : Int), (2 * x + 7 = 1) → x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p29", "statement": "∀ (x : Int), 2 * x + 7 = 1 → x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p29", "statement": "∀ x : Int, (2 * x + 7 = 1) → x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p29", "statement": "∀ x : Int, 2 * x + 7 = 1 → x = -3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 5}}
+{"id": "p30", "statement": "∀ (x : Int), 3 * x - 4 = 5 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p30", "statement": "∀ x : Int, (3 * x - 4 = 5) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p30", "statement": "∀ x : Int, 3 * x - 4 = 5 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p31", "statement": "forall (x : Int), 1 - x = 5 → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p31", "statement": "∀ (x : Int), 1 - x = 5 → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p31", "statement": "∀ x : Int, (1 - x = 5) → (x = -4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p31", "statement": "∀ x : Int, (1 - x = 5) → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p31", "statement": "∀ x : Int, 1 - x = 5 → x = -4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p32", "statement": "∀ (x : Int), (2 < x ∧ x < 4) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p32", "statement": "∀ x : Int, (2 < x ∧ x < 4) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p33", "statement": "∀ (x : Int), ((-2 : Int) < x ∧ x < 0) → x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p33", "statement": "∀ (x : Int), (-2 < x ∧ x < 0) → x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p33", "statement": "∀ x : Int, ((-2 : Int) < x ∧ x < 0) → x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p33", "statement": "∀ x : Int, (-2 < x ∧ x < 0) → x = -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p34", "statement": "∀ (x : Int), (-1 : Int) < x ∧ x < 1 → x = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p34", "statement": "∀ (x : Int), (-1 < x ∧ x < 1) → x = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p34", "statement": "∀ (x : Int), -1 < x ∧ x < 1 → x = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p34", "statement": "∀ x : Int, (-1 : Int) < x ∧ x < 1 → x = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p34", "statement": "∀ x : Int, (-1 < x ∧ x < 1) → x = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p34", "statement": "∀ x : Int, -1 < x ∧ x < 1 → x = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ (x : Int), (1 < x ∧ x < 5 ∧ x % 2 = 0) → (x = 2 ∨ x = 4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ (x : Nat), (1 < x ∧ x < 5 ∧ Nat.mod x 2 = 0) → x = 2 ∨ x = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ x : Int, ((1 < x ∧ x < 5) ∧ x % 2 = 0) → (x = 2 ∨ x = 4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ x : Int, ((x % 2 = 0) ∧ 1 < x ∧ x < 5) → (x = 2 ∨ x = 4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ x : Int, (1 < x ∧ x < 5 ∧ x % 2 = 0) → x = 2 ∨ x = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ x : Int, (x % 2 = 0) ∧ (1 < x) ∧ (x < 5) → (x = 2 ∨ x = 4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ x : Nat, (1 < x ∧ x < 5 ∧ x % 2 = 0) → (x = 2 ∨ x = 4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p35", "statement": "∀ x : Nat, (x % 2 = 0 ∧ 1 < x ∧ x < 5) → (x = 2 ∨ x = 4)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p36", "statement": "∀ (x : Nat), 2 ≤ x ∧ x ≤ 4 ∧ x % 2 = 1 → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p36", "statement": "∀ x : Int, ((x % 2 = 1) ∧ (2 ≤ x) ∧ (x ≤ 4)) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p36", "statement": "∀ x : Int, (2 ≤ x ∧ x ≤ 4 ∧ x % 2 = 1) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p36", "statement": "∀ x : Int, (x % 2 = 1 ∧ 2 ≤ x ∧ x ≤ 4) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p36", "statement": "∀ x : Nat, ((x % 2 = 1) ∧ (2 ≤ x) ∧ (x ≤ 4)) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p36", "statement": "∀ x : Nat, ((x = 2 ∨ x = 3 ∨ x = 4) ∧ x % 2 = 1 → x = 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p36", "statement": "∀ x : Nat, (x % 2 = 1 ∧ 2 ≤ x ∧ x ≤ 4) → x = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p37", "statement": "∀ n : Nat, ((n = 3 ∨ n = 4 ∨ n = 5) ∧ (n % 2 = 0)) → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p37", "statement": "∀ n : Nat, (3 ≤ n ∧ n ≤ 5 ∧ n % 2 = 0) → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p37", "statement": "∀ n : Nat, (3 ≤ n ∧ n ≤ 5 ∧ ∃ k : Nat, n = 2 * k) → n = 4", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p37", "statement": "∀ n : Nat, 3 ≤ n ∧ n ≤ 5 → n % 2 = 0 → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p37", "statement": "∀ n : Nat, 3 ≤ n ∧ n ≤ 5 ∧ 2 ∣ n → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p37", "statement": "∀ n : Nat, 3 ≤ n ∧ n ≤ 5 ∧ n % 2 = 0 → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p38", "statement": "∀ (n : Nat), n ≤ 4 → n % 3 = 2 → n = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p38", "statement": "∀ (n : Nat), n ≤ 4 ∧ n % 3 = 2 → n = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p38", "statement": "∀ n : Nat, (n ≤ 4 ∧ n % 3 = 2) → n = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p38", "statement": "∀ n : Nat, n ≤ 4 → n % 3 = 2 → n = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p38", "statement": "∀ n : Nat, n ≤ 4 ∧ n % 3 = 2 → n = 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p39", "statement": "forall (a : Int) (b : Int), a * b = 0 -> a = 0 ∨ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p39", "statement": "∀ (a b : Int), a * b = 0 → a = 0 ∨ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p39", "statement": "∀ a b : Int, a * b = 0 → a = 0 ∨ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 6}}
+{"id": "p40", "statement": "∀ (a b : Int), a * b = 1 → ((a = 1 ∧ b = 1) ∨ (a = -1 ∧ b = -1))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p40", "statement": "∀ a b : Int, a * b = 1 → ((a = 1 ∧ b = 1) ∨ (a = -1 ∧ b = -1))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p40", "statement": "∀ a b : Int, a * b = 1 → (a = 1 ∧ b = 1) ∨ (a = -1 ∧ b = -1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p41", "statement": "forall (a : Int) (b : Int), a^2 + b^2 = 0 → a = 0 ∧ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p41", "statement": "∀ (a b : Int), a ^ 2 + b ^ 2 = 0 → a = 0 ∧ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p41", "statement": "∀ a b : Int, a * a + b * b = 0 → a = 0 ∧ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p41", "statement": "∀ a b : Int, a ^ 2 + b ^ 2 = 0 → a = 0 ∧ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 5}}
+{"id": "p42", "statement": "∀ (a b : Nat), a + b = 0 → a = 0 ∧ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p42", "statement": "∀ a b : Nat, a + b = 0 → a = 0 ∧ b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 6}}
+{"id": "p43", "statement": "∀ a b : Nat, (0 < a ∧ 0 < b ∧ a + b = 2) → (a = 1 ∧ b = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p43", "statement": "∀ a b : Nat, (a > 0 ∧ b > 0 ∧ a + b = 2) → a = 1 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p43", "statement": "∀ a b : Nat, 0 < a → 0 < b → a + b = 2 → a = 1 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p43", "statement": "∀ a b : Nat, a > 0 → b > 0 → a + b = 2 → a = 1 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p43", "statement": "∀ a b : Nat, a > 0 ∧ b > 0 ∧ a + b = 2 → a = 1 ∧ b = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p44", "statement": "∀ a b : Nat, 0 < a → 0 < b → a + b ≤ 3 → a ≤ 2 ∧ b ≤ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p44", "statement": "∀ a b : Nat, 0 < a ∧ 0 < b ∧ a + b ≤ 3 → a ≤ 2 ∧ b ≤ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p44", "statement": "∀ a b : Nat, a > 0 → b > 0 → a + b ≤ 3 → a ≤ 2 ∧ b ≤ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p45", "statement": "∀ a b : Int, (2 : Int) ≤ a → (3 : Int) ≤ b → (6 : Int) ≤ a * b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p45", "statement": "∀ a b : Int, (2 ≤ a) → (3 ≤ b) → 6 ≤ a * b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p45", "statement": "∀ a b : Int, (a ≥ 2 ∧ b ≥ 3) → a * b ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p45", "statement": "∀ a b : Int, 2 ≤ a → 3 ≤ b → a * b ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p45", "statement": "∀ a b : Int, a ≥ 2 → b ≥ 3 → a * b ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p45", "statement": "∀ a b : Int, a ≥ 2 ∧ b ≥ 3 → a * b ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p46", "statement": "∀ (a b : Int), (a ≥ 2) → (b ≥ 3) → a + b ≥ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p46", "statement": "∀ (a b : Int), 2 ≤ a → 3 ≤ b → 5 ≤ a + b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p46", "statement": "∀ (a b : Nat), (2 ≤ a ∧ 3 ≤ b) → a + b ≥ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p46", "statement": "∀ a b : Int, 2 ≤ a → 3 ≤ b → 5 ≤ a + b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p46", "statement": "∀ a b : Int, a ≥ 2 → b ≥ 3 → a + b ≥ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p46", "statement": "∀ a b : Nat, 2 ≤ a → 3 ≤ b → 5 ≤ a + b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p46", "statement": "∀ a b : Nat, a ≥ 2 ∧ b ≥ 3 → a + b ≥ 5", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p47", "statement": "∀ a b : Int, (a ≤ -2 ∧ b ≤ -1) → a * b ≥ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p47", "statement": "∀ a b : Int, a ≤ -2 → b ≤ -1 → 2 ≤ a * b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p47", "statement": "∀ a b : Int, a ≤ -2 → b ≤ -1 → a * b ≥ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 4}}
+{"id": "p47", "statement": "∀ a b : Int, a ≤ -2 ∧ b ≤ -1 → a * b ≥ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p48", "statement": "∀ (a b : Int), 4 ≤ a → b ≤ 1 → 3 ≤ a - b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p48", "statement": "∀ (a b : Int), a ≥ (4 : Int) ∧ b ≤ (1 : Int) → a - b ≥ (3 : Int)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p48", "statement": "∀ a b : Int, (4 ≤ a ∧ b ≤ 1) → 3 ≤ a - b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p48", "statement": "∀ a b : Int, (4 ≤ a ∧ b ≤ 1) → a - b ≥ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p48", "statement": "∀ a b : Int, 4 ≤ a ∧ b ≤ 1 → a - b ≥ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p48", "statement": "∀ a b : Int, a ≥ 4 ∧ b ≤ 1 → a - b ≥ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p49", "statement": "∀ (a b : Int), a > b → a - b ≥ 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p49", "statement": "∀ a b : Int, a > b → 1 ≤ a - b", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p49", "statement": "∀ a b : Int, a > b → a - b ≥ 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 5}}
+{"id": "p50", "statement": "∀ (a b : Int), a < b → a - b ≤ -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p50", "statement": "∀ a b : Int, a < b → a - b ≤ (-1 : Int)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p50", "statement": "∀ a b : Int, a < b → a - b ≤ -1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 6}}
+{"id": "p51", "statement": "∀ a b : Int, ((∃ k : Int, a = 2*k+1) ∧ (∃ l : Int, b = 2*l+1)) → ∃ m : Int, a + b = 2*m", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p51", "statement": "∀ a b : Int, (a % 2 = 1 ∧ b % 2 = 1) → (a + b) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p51", "statement": "∀ a b : Int, (a % 2 ≠ 0 ∧ b % 2 ≠ 0) → (a + b) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p51", "statement": "∀ a b : Int, a % 2 = 1 → b % 2 = 1 → (a + b) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p51", "statement": "∀ a b : Nat, (a % 2 = 1 ∧ b % 2 = 1) → (a + b) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p51", "statement": "∀ a b : Nat, a % 2 = 1 → b % 2 = 1 → (a + b) % 2 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p52", "statement": "∀ (a b : Nat), a % 2 = 1 → b % 2 = 1 → (a * b) % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p52", "statement": "∀ a b : Int, ((∃ k : Int, a = 2 * k + 1) ∧ (∃ l : Int, b = 2 * l + 1)) → ∃ m : Int, a * b = 2 * m + 1", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p52", "statement": "∀ a b : Nat, (a % 2 = 1 ∧ b % 2 = 1) → (a * b) % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p52", "statement": "∀ a b : Nat, (a % 2 = 1 ∧ b % 2 = 1) → a * b % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p52", "statement": "∀ a b : Nat, a % 2 = 1 → b % 2 = 1 → (a * b) % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p53", "statement": "∀ (a b : Int), a % 2 = 0 → b % 2 = 1 → (a - b) % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p53", "statement": "∀ a b : Int, ((a % 2 = 0) ∧ (b % 2 = 1)) → ((a - b) % 2 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p53", "statement": "∀ a b : Int, (a % 2 = 0) → (b % 2 = 1) → ((a - b) % 2 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p53", "statement": "∀ a b : Int, (∃ k : Int, a = 2 * k) → (∃ k : Int, b = 2 * k + 1) → ∃ k : Int, a - b = 2 * k + 1", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p53", "statement": "∀ a b : Int, a % 2 = 0 → b % 2 = 1 → (a - b) % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p54", "statement": "∀ a b : Int, ((a * b) % 2 = 1) ↔ ((a % 2 = 1) ∧ (b % 2 = 1))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p54", "statement": "∀ a b : Int, ((a * b) % 2 = 1) ↔ (a % 2 = 1 ∧ b % 2 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p54", "statement": "∀ a b : Int, ((a * b) % 2 ≠ 0) ↔ ((a % 2 ≠ 0) ∧ (b % 2 ≠ 0))", "compiled": true, "gold": true, "diamond": null, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p54", "statement": "∀ a b : Int, (a * b) % 2 = 1 ↔ (a % 2 = 1 ∧ b % 2 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p54", "statement": "∀ a b : Nat, (a * b) % 2 = 1 ↔ (a % 2 = 1 ∧ b % 2 = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p54", "statement": "∀ a b : Nat, (a * b) % 2 = 1 ↔ a % 2 = 1 ∧ b % 2 = 1", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ (a b : Int), a % 2 = 1 → b % 2 = 1 → (a ^ 2 - b ^ 2) % 8 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, (a % 2 = 1 ∧ b % 2 = 1) → ((a * a - b * b) % 8 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, (a % 2 = 1 ∧ b % 2 = 1) → 8 ∣ a ^ 2 - b ^ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, (¬ (a % 2 = 0) ∧ ¬ (b % 2 = 0)) → ((a ^ 2 - b ^ 2) % 8 = 0)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, (∃ k : Int, a = 2 * k + 1) → (∃ l : Int, b = 2 * l + 1) → ∃ m : Int, a ^ 2 - b ^ 2 = 8 * m", "compiled": true, "gold": null, "diamond": null, "faithful": null, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, a % 2 = 1 → b % 2 = 1 → (a * a - b * b) % 8 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, a % 2 = 1 → b % 2 = 1 → 8 ∣ a ^ 2 - b ^ 2", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p55", "statement": "∀ a b : Int, a % 2 = 1 ∧ b % 2 = 1 → 8 ∣ (a^2 - b^2)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p56", "statement": "forall (a : Nat) (b : Nat), a % 3 = 1 → b % 3 = 2 → a + b % 3 = 0", "compiled": true, "gold": false, "diamond": null, "faithful": false, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p56", "statement": "∀ (a b : Int), a % 3 = 1 → b % 3 = 2 → (a + b) % 3 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p56", "statement": "∀ a b : Int, (a % 3 = 1 ∧ b % 3 = 2) → (a + b) % 3 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p56", "statement": "∀ a b : Int, a % 3 = 1 ∧ b % 3 = 2 → (a + b) % 3 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p56", "statement": "∀ a b : Nat, a % 3 = 1 → b % 3 = 2 → (a + b) % 3 = 0", "compiled": true, "gold": true, "diamond": true, "faithful": false, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p57", "statement": "∀ (a b : Int), a ^ 2 + b ^ 2 = 1 ∧ a + b = 1 → ((a = 1 ∧ b = 0) ∨ (a = 0 ∧ b = 1))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p57", "statement": "∀ (a b : Int), a ^ 2 + b ^ 2 = 1 ∧ a + b = 1 → (a = 1 ∧ b = 0) ∨ (a = 0 ∧ b = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p57", "statement": "∀ a b : Int, (a * a + b * b = 1 ∧ a + b = 1) → ((a = 1 ∧ b = 0) ∨ (a = 0 ∧ b = 1))", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p57", "statement": "∀ a b : Int, a ^ 2 + b ^ 2 = 1 → a + b = 1 → (a = 1 ∧ b = 0) ∨ (a = 0 ∧ b = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p57", "statement": "∀ a b : Int, a ^ 2 + b ^ 2 = 1 ∧ a + b = 1 → (a = 1 ∧ b = 0 ∨ a = 0 ∧ b = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p57", "statement": "∀ a b : Int, a ^ 2 + b ^ 2 = 1 ∧ a + b = 1 → (a = 1 ∧ b = 0) ∨ (a = 0 ∧ b = 1)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p58", "statement": "forall (a : Int) (b : Int), a ≠ b → a^2 = b^2 → a + b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"meta-llama/Llama-3.1-8B-Instruct": 1}}
+{"id": "p58", "statement": "∀ (a b : Int), a * a = b * b → a ≠ b → a + b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p58", "statement": "∀ a b : Int, (a ^ 2 = b ^ 2 ∧ a ≠ b) → a + b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p58", "statement": "∀ a b : Int, a ^ 2 = b ^ 2 → a ≠ b → a + b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p58", "statement": "∀ a b : Int, a ^ 2 = b ^ 2 ∧ a ≠ b → a + b = 0", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p59", "statement": "∀ (n : Nat), n / 2 = 2 ∧ n % 2 = 0 → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p59", "statement": "∀ n : Nat, (n / 2 = 2 ∧ n % 2 = 0) → n = 4", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 6}}
+{"id": "p60", "statement": "∀ (n : Nat), n / 2 = 1 → (n = 2 ∨ n = 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p60", "statement": "∀ n : Nat, Nat.div n 2 = 1 → n = 2 ∨ n = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p60", "statement": "∀ n : Nat, n / 2 = 1 → (n = 2 ∨ n = 3)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p60", "statement": "∀ n : Nat, n / 2 = 1 → n = 2 ∨ n = 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 5}}
+{"id": "p61", "statement": "∀ (n : Nat), (n * n < 10) → n ≤ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p61", "statement": "∀ (n : Nat), n * n < 10 → n ≤ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p61", "statement": "∀ n : Nat, n * n < 10 → n ≤ 3", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 5}}
+{"id": "p62", "statement": "∀ (n : Nat), 2 < n → n * n ≥ 9", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p62", "statement": "∀ (n : Nat), n > 2 → n * n ≥ 9", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 2}}
+{"id": "p62", "statement": "∀ n : Nat, 2 < n → 9 ≤ n * n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p62", "statement": "∀ n : Nat, 2 < n → n * n ≥ 9", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p62", "statement": "∀ n : Nat, 2 < n → n ^ 2 ≥ 9", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p63", "statement": "∀ (n : Int), (2 : Int) < n → (n ^ 2 - n) ≥ (6 : Int)", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p63", "statement": "∀ (n : Int), 2 < n → n ^ 2 - n ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p63", "statement": "∀ (n : Int), n > 2 → n ^ 2 - n ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p63", "statement": "∀ n : Int, 2 < n → 6 ≤ n ^ 2 - n", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}
+{"id": "p63", "statement": "∀ n : Int, n > 2 → n * n - n ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 3}}
+{"id": "p63", "statement": "∀ n : Nat, n > 2 → n ^ 2 - n ≥ 6", "compiled": true, "gold": true, "diamond": true, "faithful": true, "count": {"openai/gpt-oss-20b": 1}}

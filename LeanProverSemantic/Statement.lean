@@ -254,7 +254,10 @@ def compare (ref gen : Expr) : MetaM MessageData :=
 def elabStatement (t : Syntax) : TermElabM Expr := do
   let e ← elabTerm t (some (mkSort Level.zero))
   synthesizeSyntheticMVarsNoPostponing
-  instantiateMVars e
+  let e ← instantiateMVars e
+  -- Lean recovers from an unknown name with `sorry`; that statement did not elaborate.
+  if e.hasSyntheticSorry then throwAbortCommand
+  return e
 
 syntax (name := compareCmd) "#compare " term " with " term : command
 
