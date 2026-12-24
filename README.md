@@ -34,6 +34,37 @@ depends on: slack, vacuity, or a misformalization.
 (0..6) or `Int` (-6..6), at most three; hypotheses and conclusion must be
 decidable.
 
+`#compare ref with stmt` checks a statement against a reference: hypotheses and
+conclusion must match at every grid point.
+
+## Result: the tiers miss the error models make
+
+gpt-oss-20b and Llama-3.1-8B-Instruct formalized 64 problems, 8 samples each
+(Sophia job 215308). The bars were set before the run in
+[PLAN.md](experiments/autoformalize/PLAN.md). All three failed.
+
+| Bar | Needed | Got |
+|---|---|---|
+| Gradeable samples that are unfaithful | ≥ 5% | 4.7% (23/492) |
+| Gold failures that are unfaithful | ≥ 90% | 2/2 |
+| Unfaithful statements gold catches | ≥ 50% | 10% (2/20) |
+| Unfaithful rate, diamond fail minus diamond pass | ≥ +20 points | −5.9 points (0/1 vs 18/305) |
+
+All 20 distinct unfaithful statements use `Nat` where the problem says integer.
+18 of them are true and tight over `Nat`, so gold and diamond pass them. Neither
+tier looks at whether a variable's type is too narrow.
+
+Llama contributes 18 gradeable samples: 418 of its 512 were refused before Lean,
+nearly all for containing a proof or declaration. The result rests on gpt-oss-20b
+and on easy problems. The first grading counted statements with unknown names as
+compiled; that is fixed, and no bar number changed.
+
+```bash
+lake build && cd experiments/autoformalize
+qsub sophia.pbs                      # generate and grade
+python grade.py results SAMPLES...   # grade only
+```
+
 ## Defect classes covered
 
 `LeanProverSemantic/Examples/Statements.lean`, locked with `#guard_msgs`:
