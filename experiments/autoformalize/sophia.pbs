@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -A EVITA
+#PBS -q single-gpu
+#PBS -l select=1:ngpus=1:ncpus=32:mem=120gb
+#PBS -l walltime=01:30:00
+#PBS -l filesystems=home:grand
+#PBS -j oe
+#PBS -N lean_tiers
+set -eo pipefail
+W=/grand/EVITA/eric-spencer/lean-prover-semantic
+export HF_HOME=/grand/EVITA/eric-spencer/hf-cache HF_HUB_OFFLINE=1
+export TIKTOKEN_RS_CACHE_DIR=/grand/EVITA/eric-spencer/tiktoken-rs-cache
+export ELAN_HOME=$W/elan PATH=$W/elan/bin:$PATH
+export VLLM_CACHE_ROOT=$W/cache XDG_CACHE_HOME=$W/cache
+module use /soft/modulefiles; module load conda; conda activate base
+cd "$W/repo/experiments/autoformalize"
+OUT=$W/runs/${PBS_JOBID%%.*}; mkdir -p "$OUT"
+git rev-parse HEAD | tee "$OUT/commit"
+python generate.py openai/gpt-oss-20b "$OUT/gpt-oss-20b.jsonl"
+python generate.py meta-llama/Llama-3.1-8B-Instruct "$OUT/llama-3.1-8b.jsonl"
+python grade.py "$OUT" "$OUT"/gpt-oss-20b.jsonl "$OUT"/llama-3.1-8b.jsonl

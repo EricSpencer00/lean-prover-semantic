@@ -40,13 +40,18 @@ def grid : List (List Int) → List (List Int)
   | [] => [[]]
   | d :: ds => (grid ds).flatMap fun rest => d.map (· :: rest)
 
-def natLit? (e : Expr) : Option Nat :=
+/-- Value of a `Nat` or `Int` literal. -/
+def lit? (e : Expr) : Option Int :=
   match e with
   | .lit (.natVal n) => some n
   | _ =>
-    if e.isAppOfArity ``OfNat.ofNat 3 && (e.getArg! 0).isConstOf ``Nat then
+    if e.isAppOfArity ``OfNat.ofNat 3 then
       match e.getArg! 1 with
       | .lit (.natVal n) => some n
+      | _ => none
+    else if e.isAppOfArity ``Neg.neg 3 then
+      match e.getArg! 2 |>.getAppArgs with
+      | #[_, .lit (.natVal n), _] => some (-n)
       | _ => none
     else none
 
@@ -66,14 +71,16 @@ def evalBool (e : Expr) : MetaM (Option Bool) := do
 def andE (p q : Expr) : Expr := mkApp2 (mkConst ``And) p q
 def orE (p q : Expr) : Expr := mkApp2 (mkConst ``Or) p q
 
-/-- Replace Nat literal argument `i` of relation `e` by `n + delta`. -/
+/-- Replace `Nat` or `Int` literal argument `i` of relation `e` by `n + delta`. -/
 def shiftLit (e : Expr) (i : Nat) (delta : Int) : Array (String × Expr) := Id.run do
   let args := e.getAppArgs
-  unless (args[0]!).isConstOf ``Nat do return #[]
-  let some n := natLit? args[i]! | return #[]
-  let m := (n : Int) + delta
-  if m < 0 then return #[]
-  return #[(s!"{n} → {m}", mkAppN e.getAppFn (args.modify i fun _ => mkNatLit m.toNat))]
+  let isNat := (args[0]!).isConstOf ``Nat
+  unless isNat || (args[0]!).isConstOf ``Int do return #[]
+  let some n := lit? args[i]! | return #[]
+  let m := n + delta
+  if isNat && m < 0 then return #[]
+  let new := if isNat then mkNatLit m.toNat else toExpr m
+  return #[(s!"{n} → {m}", mkAppN e.getAppFn (args.modify i fun _ => new))]
 
 partial def mutants (e : Expr) : MetaM (Array (String × Expr)) := do
   let args := e.getAppArgs
@@ -90,6 +97,19 @@ partial def mutants (e : Expr) : MetaM (Array (String × Expr)) := do
     let qs ← mutants q
     return #[("drop right disjunct", p), ("drop left disjunct", q)]
       ++ ps.map (fun (d, p') => (d, orE p' q)) ++ qs.map (fun (d, q') => (d, orE p q'))
+  else if e.isAppOfArity ``Iff 2 then
+    let p := args[0]!
+    let q := args[1]!
+    let iff p q := mkApp2 (mkConst ``Iff) p q
+    let ps ← mutants p
+    let qs ← mutants q
+    return ps.map (fun (d, p') => (d, iff p' q)) ++ qs.map (fun (d, q') => (d, iff p q'))
+  else if e.isAppOfArity ``GE.ge 4 then
+    mutants (← mkAppM ``LE.le #[args[3]!, args[2]!])
+  else if e.isAppOfArity ``GT.gt 4 then
+    mutants (← mkAppM ``LT.lt #[args[3]!, args[2]!])
+  else if e.isAppOfArity ``Dvd.dvd 4 then
+    return shiftLit e 2 1 ++ shiftLit e 2 (-1)
   else if e.isAppOfArity ``LE.le 4 then
     let mut out := #[]
     try
@@ -106,7 +126,15 @@ partial def mutants (e : Expr) : MetaM (Array (String × Expr)) := do
 def fmtPoint (names : Array Name) (pt : List Int) : String :=
   " ".intercalate ((names.toList.zip pt).map fun (n, v) => s!"{n}={v}")
 
-def grade (xs : Array Expr) (concl : Expr) : MetaM (Array MessageData) := do
+/-- A statement over grid variables, with each part as an open `decide` term. -/
+structure Parsed where
+  vars : Array Expr
+  names : Array Name
+  kinds : Array Kind
+  hyps : Array Expr
+  concl : Expr
+
+def parse (xs : Array Expr) (concl : Expr) : MetaM Parsed := do
   let mut vars := #[]
   let mut kinds := #[]
   let mut hyps := #[]
@@ -121,29 +149,30 @@ def grade (xs : Array Expr) (concl : Expr) : MetaM (Array MessageData) := do
     else if ← isProp ty then
       hyps := hyps.push ty
     else
-      return #[m!"gold     skip  unsupported binder type {ty}"]
-  if vars.size > maxVars then
-    return #[m!"gold     skip  more than {maxVars} variables"]
+      throwError "unsupported binder type {ty}"
+  if vars.size > maxVars then throwError "more than {maxVars} variables"
   let names ← vars.mapM fun v => v.fvarId!.getUserName
-  let some conclD ← decideOpen concl
-    | return #[m!"gold     skip  conclusion is not decidable"]
-  let mut hypDs := #[]
-  for h in hyps do
-    let some d ← decideOpen h
-      | return #[m!"gold     skip  hypothesis {h} is not decidable"]
-    hypDs := hypDs.push d
-  let vars' := vars
-  let kinds' := kinds
-  let eval : List Int → Expr → MetaM Bool := fun pt d => do
-    let vals := (kinds'.toList.zip pt).toArray.map fun (k, v) => k.toExpr v
-    match ← evalBool (d.replaceFVars vars' vals) with
-    | some b => pure b
-    | none => throwError "could not evaluate at {fmtPoint names pt}"
+  let some conclD ← decideOpen concl | throwError "conclusion is not decidable"
+  let hypDs ← hyps.mapM fun h => do
+    let some d ← decideOpen h | throwError "hypothesis {h} is not decidable"
+    pure d
+  return { vars, names, kinds, hyps := hypDs, concl := conclD }
+
+def Parsed.eval (s : Parsed) (pt : List Int) (d : Expr) : MetaM Bool := do
+  let vals := (s.kinds.toList.zip pt).toArray.map fun (k, v) => k.toExpr v
+  match ← evalBool (d.replaceFVars s.vars vals) with
+  | some b => pure b
+  | none => throwError "could not evaluate at {fmtPoint s.names pt}"
+
+def grade (xs : Array Expr) (concl : Expr) : MetaM (Array MessageData) := do
+  let s ← parse xs concl
+  let { names, kinds, hyps, .. } := s
+  let eval := s.eval
   let pts := grid (kinds.toList.map Kind.domain)
   let mut table := #[]
   for pt in pts do
-    let hv ← hypDs.mapM (eval pt)
-    let cv ← eval pt conclD
+    let hv ← hyps.mapM (eval pt)
+    let cv ← eval pt s.concl
     table := table.push (pt, hv, cv)
   let dom := ", ".intercalate ((names.toList.zip kinds.toList).map fun (n, k) =>
     match k with
@@ -194,6 +223,44 @@ def validate (stmt : Expr) (thm? : Option Name) : MetaM MessageData := do
     catch e => pure #[m!"gold     skip  {e.toMessageData}"]
   return MessageData.joinSep (out ++ rest).toList "\n"
 
+/-- Two statements agree when, at every grid point, their hypotheses hold together
+and their conclusions have the same truth value. Variables match by name. A `Nat`
+variable counts as an `Int` with the hypothesis `0 ≤ x`. -/
+def compare (ref gen : Expr) : MetaM MessageData :=
+  forallTelescope ref fun xs c => forallTelescope gen fun ys d => do
+    let r ← parse xs c
+    let g ← parse ys d
+    let perm := r.names.map (g.names.idxOf? ·)
+    if r.names.size != g.names.size || perm.any Option.isNone then
+      return m!"agree    FAIL  variables {r.names.toList} vs {g.names.toList}"
+    let reorder (pt : List Int) : List Int :=
+      g.names.toList.map fun n => pt[(r.names.idxOf? n).getD 0]!
+    let admits (s : Parsed) (pt : List Int) : Bool :=
+      (s.kinds.toList.zip pt).all fun (k, v) => match k with
+        | .nat => v ≥ 0
+        | .int => true
+    let holds (s : Parsed) (pt : List Int) : MetaM Bool := do
+      unless admits s pt do return false
+      s.hyps.allM (s.eval pt)
+    for pt in grid (r.names.toList.map fun _ => Kind.int.domain) do
+      let pt' := reorder pt
+      if (← holds r pt) != (← holds g pt') then
+        return m!"agree    FAIL  hypotheses differ at {fmtPoint r.names pt}"
+      if admits r pt && admits g pt' then
+        if (← r.eval pt r.concl) != (← g.eval pt' g.concl) then
+          return m!"agree    FAIL  conclusions differ at {fmtPoint r.names pt}"
+    return m!"agree    PASS"
+
+def elabStatement (t : Syntax) : TermElabM Expr := do
+  let e ← elabTerm t (some (mkSort Level.zero))
+  synthesizeSyntheticMVarsNoPostponing
+  instantiateMVars e
+
+syntax (name := compareCmd) "#compare " term " with " term : command
+
+@[command_elab compareCmd] def elabCompare : CommandElab := fun stx => liftTermElabM do
+  logInfo (← compare (← elabStatement stx[1]) (← elabStatement stx[3]))
+
 syntax (name := validateCmd) "#validate " term : command
 
 @[command_elab validateCmd] def elabValidate : CommandElab := fun stx => liftTermElabM do
@@ -206,10 +273,7 @@ syntax (name := validateCmd) "#validate " term : command
     catch _ => pure ()
   let stmt ← match thm? with
     | some n => pure (← getConstInfo n).type
-    | none => do
-      let e ← elabTerm t (some (mkSort Level.zero))
-      synthesizeSyntheticMVarsNoPostponing
-      instantiateMVars e
+    | none => elabStatement t
   logInfo (← validate stmt thm?)
 
 end LeanProverSemantic.Statement

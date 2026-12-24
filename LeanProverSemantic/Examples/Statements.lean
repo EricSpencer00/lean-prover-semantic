@@ -84,4 +84,16 @@ diamond  PASS  4/4 mutants refuted -/
 #guard_msgs in
 #validate sum_le_sorry
 
+/-- info: agree    PASS -/
+#guard_msgs in
+#compare ∀ x : Int, 0 < x → x * x = 9 → x = 3 with ∀ x : Nat, x > 0 → x ^ 2 = 9 → x = 3
+
+/-- info: agree    FAIL  hypotheses differ at x=-2 -/
+#guard_msgs in -- True over `Nat`, but the negative root is gone.
+#compare ∀ x : Int, x * x = 4 → x = 2 ∨ x = -2 with ∀ x : Nat, x * x = 4 → x = 2
+
+/-- info: agree    FAIL  conclusions differ at n=4 -/
+#guard_msgs in
+#compare ∀ n : Nat, n ≤ 3 → n ≤ 3 with ∀ n : Nat, n ≤ 3 → n ≤ 100
+
 end LeanProverSemantic.Examples.Statements
